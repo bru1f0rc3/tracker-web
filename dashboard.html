@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseTrack — Дашборд</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Pulse<span>Track</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+        <a href="dashboard.html" class="nav-link is-active">Дашборд</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-header">
+      <div class="container dashboard-header-row">
+        <div>
+          <p class="eyebrow">Собранные данные</p>
+          <h1>Дашборд поведения пользователей</h1>
+          <p class="hero-subtitle">
+            Походи по «Главной» и «О проекте», покликай, поскролль — а потом вернись сюда.
+          </p>
+        </div>
+        <button type="button" class="btn btn-secondary" id="clear-stats-btn" data-track="dashboard-clear-stats">
+          Очистить статистику
+        </button>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <div class="container">
+
+        <!--
+          Пустое состояние: показывается, если данных ещё нет.
+          В dashboard.js нужно скрывать этот блок, когда данные найдены,
+          и показывать обратно после очистки статистики.
+        -->
+        <div class="empty-state" id="empty-state">
+          <p>Данных пока нет.</p>
+          <p>Зайди на «Главную» или «О проекте», покликай по кнопкам и карточкам, поскролль страницу — и вернись сюда.</p>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-card">
+            <p class="stat-label">Всего кликов</p>
+            <p class="stat-value" id="stat-total-clicks">—</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Популярный элемент</p>
+            <p class="stat-value stat-value-text" id="stat-top-element">—</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Средняя глубина скролла</p>
+            <p class="stat-value" id="stat-avg-scroll">—</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Всего просмотров страниц</p>
+            <p class="stat-value" id="stat-total-pageviews">—</p>
+          </div>
+        </div>
+
+        <div class="dashboard-columns">
+
+          <div class="panel">
+            <h2 class="panel-title">Просмотры по страницам</h2>
+            <!-- dashboard.js: наполнить списком <li> вида "index.html — 3 просмотра" -->
+            <ul class="data-list" id="page-views-list"></ul>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title">Время на страницах</h2>
+            <!-- dashboard.js: наполнить списком <li> вида "about.html — 42 сек" -->
+            <ul class="data-list" id="time-per-page-list"></ul>
+          </div>
+
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">Журнал последних событий</h2>
+          <!-- dashboard.js: наполнить таблицу строками из localStorage (последние ~20 событий) -->
+          <table class="events-table">
+            <thead>
+              <tr>
+                <th>Тип</th>
+                <th>Элемент</th>
+                <th>Страница</th>
+                <th>Время</th>
+              </tr>
+            </thead>
+            <tbody id="events-log">
+              <!-- сюда dashboard.js добавляет строки <tr> -->
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 PulseTrack. Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="js/dashboard.js" defer></script>
+</body>
+</html>

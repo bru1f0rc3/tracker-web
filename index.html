@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseTrack — Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Pulse<span>Track</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link is-active">Главная</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+        <a href="dashboard.html" class="nav-link">Дашборд</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Демо-сайт для трекинга поведения</p>
+          <h1>Понимаем, как люди на самом деле пользуются сайтом</h1>
+          <p class="hero-subtitle">
+            Эта страница — тестовый полигон: каждый клик, скролл и визит
+            собираются в фоне и превращаются в цифры на дашборде.
+          </p>
+          <div class="hero-actions">
+            <a href="dashboard.html" class="btn btn-primary" data-track="hero-cta-dashboard">Смотреть дашборд</a>
+            <a href="about.html" class="btn btn-secondary" data-track="hero-cta-about">Узнать больше</a>
+          </div>
+        </div>
+        <div class="hero-graphic" data-track="hero-illustration" aria-hidden="true">
+          <svg viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="110" width="30" height="60" rx="4"/>
+            <rect x="55" y="80" width="30" height="90" rx="4"/>
+            <rect x="100" y="40" width="30" height="130" rx="4"/>
+            <rect x="145" y="95" width="30" height="75" rx="4"/>
+            <rect x="190" y="60" width="30" height="110" rx="4"/>
+            <path d="M25 105 L70 75 L115 35 L160 90 L205 55" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" class="hero-graphic-line"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Что собирает трекер</h2>
+        <div class="card-grid">
+          <div class="card" data-track="feature-card-clicks">
+            <div class="card-icon">01</div>
+            <h3>Клики</h3>
+            <p>Любой элемент с меткой <code>data-track</code> фиксируется при клике: кнопки, ссылки, карточки.</p>
+          </div>
+          <div class="card" data-track="feature-card-scroll">
+            <div class="card-icon">02</div>
+            <h3>Глубина скролла</h3>
+            <p>Насколько далеко пользователь долистал страницу — в процентах от общей высоты.</p>
+          </div>
+          <div class="card" data-track="feature-card-time">
+            <div class="card-icon">03</div>
+            <h3>Время на странице</h3>
+            <p>Сколько секунд человек провёл на каждой странице сайта за визит.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article">
+      <div class="container article-inner">
+        <h2 class="section-title">Зачем вообще нужна веб-аналитика</h2>
+        <p>
+          Любой сайт — это набор предположений о том, что нужно людям. Аналитика превращает
+          эти предположения в проверяемые факты: какие кнопки замечают, а какие игнорируют,
+          до какого места долистывают статью, с какой страницы уходят чаще всего.
+        </p>
+        <p>
+          Без данных команда спорит о вкусах. С данными — смотрит на цифры и договаривается быстрее.
+          Именно поэтому даже небольшой самодельный трекер, вроде этого демо-сайта, — уже полезный
+          инструмент: он показывает, где именно теряется внимание пользователя.
+        </p>
+        <p>
+          Подробнее о том, как устроен этот конкретный трекер и что он умеет,
+          можно почитать на <a href="about.html" data-track="article-link-about">странице о проекте</a>.
+        </p>
+        <p>
+          Хорошая аналитика начинается с простых вопросов. Сколько людей вообще дочитывают
+          статью до конца? На каком абзаце внимание падает? Какая кнопка призыва к действию
+          работает лучше — та, что в начале страницы, или та, что в конце? Ответы на эти
+          вопросы редко очевидны заранее, и почти всегда удивляют даже опытную команду.
+        </p>
+        <p>
+          Ещё один частый вывод из подобных данных — то, что пользователи ведут себя
+          совсем не так, как задумывал дизайнер. Кнопка, на которую все смотрят и которую
+          все же не нажимают, элемент интерфейса, который кликают "просто так", хотя он
+          не кликабелен, — всё это видно только через данные о реальном поведении, а не
+          через догадки.
+        </p>
+        <p>
+          Именно поэтому у большинства современных продуктовых команд аналитик — не
+          человек "для отчётов после факта", а участник ежедневных решений: какую фичу
+          доделывать, какую — выпиливать, а какую гипотезу стоит проверить в первую очередь.
+        </p>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Подписаться на дайджест аналитики</h2>
+          <p>Раз в неделю — короткая подборка о том, как читать данные о поведении пользователей.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="you@email.com" class="newsletter-input" aria-label="Email">
+          <button type="submit" class="btn btn-primary" data-track="newsletter-subscribe">Подписаться</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 PulseTrack. Учебный проект.</p>
+      <div class="footer-links">
+        <a href="#" data-track="footer-link-privacy">Политика конфиденциальности</a>
+        <a href="#" data-track="footer-link-contact">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/tracker.js" defer></script>
+</body>
+</html>

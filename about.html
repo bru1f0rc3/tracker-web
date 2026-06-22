@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseTrack — О проекте</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Pulse<span>Track</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link is-active">О проекте</a>
+        <a href="dashboard.html" class="nav-link">Дашборд</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">О проекте</p>
+        <h1>Как устроен PulseTrack</h1>
+        <p class="hero-subtitle">
+          Небольшой pet-проект: демо-сайт, собственный трекер поведения на чистом JavaScript
+          и дашборд, который превращает сырые события в понятные цифры.
+        </p>
+      </div>
+    </section>
+
+    <section class="article">
+      <div class="container article-inner">
+        <h2 class="section-title">Что фиксирует трекер</h2>
+        <p>
+          На каждой странице сайта работает один и тот же скрипт. Он слушает клики по элементам
+          с атрибутом <code>data-track</code>, следит за прокруткой страницы и считает время,
+          проведённое на странице, — без сторонних сервисов, только браузерные API.
+        </p>
+        <p>
+          Все события копятся локально, в хранилище браузера, и попадают
+          на <a href="dashboard.html" data-track="article-link-dashboard">страницу дашборда</a>,
+          где превращаются в понятные метрики: топ кликаемых элементов, средняя глубина
+          прочтения, время по каждой странице.
+        </p>
+      </div>
+    </section>
+
+    <section class="team">
+      <div class="container">
+        <h2 class="section-title">Команда проекта</h2>
+        <div class="card-grid">
+          <div class="card team-card" data-track="team-card-frontend">
+            <div class="avatar" aria-hidden="true">FE</div>
+            <h3>Фронтенд</h3>
+            <p>HTML, CSS и вся логика трекера на чистом JavaScript, без фреймворков.</p>
+          </div>
+          <div class="card team-card" data-track="team-card-analytics">
+            <div class="avatar" aria-hidden="true">AN</div>
+            <h3>Аналитика</h3>
+            <p>Разбор событий, расчёт метрик, оформление выводов в виде дашборда.</p>
+          </div>
+          <div class="card team-card" data-track="team-card-design">
+            <div class="avatar" aria-hidden="true">UX</div>
+            <h3>Дизайн</h3>
+            <p>Простая, спокойная вёрстка, которая не отвлекает от самих данных.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+        <div class="faq-list">
+          <div class="faq-item" data-track="faq-item-storage">
+            <h3>Где хранятся данные?</h3>
+            <p>Прямо в браузере пользователя, в localStorage. Никуда на сервер ничего не отправляется.</p>
+          </div>
+          <div class="faq-item" data-track="faq-item-privacy">
+            <h3>Это безопасно?</h3>
+            <p>Да — это учебный демо-проект, данные не покидают устройство и легко очищаются с дашборда.</p>
+          </div>
+          <div class="faq-item" data-track="faq-item-tech">
+            <h3>На чём написано?</h3>
+            <p>Чистый HTML, CSS и JavaScript — без сборщиков и библиотек, чтобы было видно каждую деталь.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Есть вопрос по проекту?</h2>
+          <p>Напишите — ответим и разберём, как устроена та или иная часть трекера.</p>
+        </div>
+        <a href="#" class="btn btn-primary" data-track="about-cta-contact">Написать нам</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 PulseTrack. Учебный проект.</p>
+      <div class="footer-links">
+        <a href="#" data-track="footer-link-privacy">Политика конфиденциальности</a>
+        <a href="#" data-track="footer-link-contact">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/tracker.js" defer></script>
+</body>
+</html>
